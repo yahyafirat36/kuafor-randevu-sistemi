@@ -121,7 +121,7 @@ public class MainGUI extends JFrame {
         // "Saç Kesim - 300" metnini parçalayýp fiyatý alýyoruz
         String[] parcalar = hizmetStr.split("-");
         String hizAd = parcalar[0].trim();
-        double fiyat = Double.parseDouble(parcalar[1].trim());
+        double fiyat = Double.parseDouble(parcalar[1].trim().replace(".", "")); // "15.000" binlik ayraçlý yazýldýýý için noktayý kaldýrýyoruz
         
         Hizmet h = new Hizmet(hizAd, fiyat);
         
