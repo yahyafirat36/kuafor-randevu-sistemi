@@ -1,0 +1,9 @@
+# Derlenmiş Java dosyaları
+*.class
+bin/
+out/
+
+# IDE
+.metadata/
+.idea/
+*.iml
