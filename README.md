@@ -1,17 +1,17 @@
-# Kuaför Randevu Sistemi
+# Barber Appointment System
 
-Java Swing ile yazılmış masaüstü kuaför randevu otomasyonu. Müşteri adı, tarih, saat, çalışan ve hizmet seçilerek randevu oluşturulur; seçili randevu iptal edilip iptal geçmişine taşınır. Aynı tarih ve saatte ikinci bir randevu engellenir.
+A Java Swing desktop app for managing appointments at a hair salon. Enter the customer's name, date, time, staff member and service to book an appointment. Selected appointments can be cancelled and moved to a cancellation history, and two bookings at the same date and time are blocked. The interface is in Turkish.
 
-## Sınıflar
+## Classes
 
-- `kisi`: soyut temel sınıf, `musteri` ve `calisan` bundan türer
-- `Hizmet`: `Ucretlendirilebilir` arayüzünü uygular
-- `Randevu`: müşteri, çalışan ve hizmeti bir araya getirir
-- `MainGUI`: arayüz ve programın giriş noktası
+- `kisi` (person): abstract base class for `musteri` (customer) and `calisan` (staff member)
+- `Hizmet` (service): implements the `Ucretlendirilebilir` (billable) interface
+- `Randevu` (appointment): links a customer, a staff member and a service
+- `MainGUI`: the user interface and entry point
 
-## Çalıştırma
+## Getting started
 
-Kaynak dosyalar Windows-1254 (Türkçe) kodlamasıyla kaydedilmiştir.
+The source files are saved in Windows-1254 (Turkish) encoding.
 
 ```bash
 cd kuaför
@@ -19,4 +19,8 @@ javac -encoding windows-1254 -d out *.java
 java -cp out kuaför.MainGUI
 ```
 
-Eclipse kullanıyorsanız projeyi içe aktarıp `MainGUI` sınıfını çalıştırabilirsiniz.
+In Eclipse, import the project and run the `MainGUI` class.
+
+## Tech stack
+
+Java, Swing, object-oriented design (inheritance, abstract classes, interfaces)
